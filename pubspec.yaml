@@ -1,0 +1,30 @@
+name: evaluacion_dm
+description: "A new Flutter project."
+publish_to: 'none' 
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.8.1
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # Íconos estilo iOS
+  cupertino_icons: ^1.0.8
+
+  # --- Dependencias añadidas ---
+  # Para consumir la API REST (OpenWeather)
+  http: ^1.5.0
+
+  # Para gestión de estado
+  provider: ^6.0.5
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
